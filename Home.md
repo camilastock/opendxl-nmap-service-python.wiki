@@ -1,15 +1,15 @@
-# Nmap DXL Python Service
+# Nmap OpenDXL Python Service
 
-See the navigation bar on the right for an overview of the Nmap DXL Python Service and examples.
+See the navigation bar on the right for an overview of the Nmap OpenDXL Python Service and examples.
 
 ## Overview
 
-The Nmap DXL Python Service exposes access to the [Nmap tool](https://nmap.org)
+The Nmap OpenDXL Python Service exposes access to the [Nmap tool](https://nmap.org)
 via  [Data Exchange Layer](http://www.mcafee.com/us/solutions/data-exchange-layer.aspx) (DXL) fabric.
 
 ## Installation
 
-To start using the DXL Nmap Python Service:
+To start using the OpenDXL Nmap Python Service:
 
 * Download the [Latest Release](https://github.com/camilastock/opendxl-nmap-service-python/releases)
 * Extract the release .zip file
