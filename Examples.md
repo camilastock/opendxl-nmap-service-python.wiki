@@ -7,7 +7,7 @@ For more information see:
 
 ## Prerequisites
 * The samples configuration step has been completed (see [Sample Configuration](https://github-lvs.corpzone.internalzone.com/detect/opendxl-nmap-service-python/wiki/Samples-Configuration) wiki)
-* The DXL Nmap Service Python is running (see [Running](https://github-lvs.corpzone.internalzone.com/detect/opendxl-nmap-service-python/wiki/Running) wiki)
+* The OpenDXL Nmap Service Python is running (see [Running](https://github-lvs.corpzone.internalzone.com/detect/opendxl-nmap-service-python/wiki/Running) wiki)
 
 ## Setup
 Modify the example to include the targets and options in the file you want to scan.
@@ -65,7 +65,7 @@ The majority of the sample code is shown below:
             print "Error invoking service with topic '{0}': {1} ({2})".format(
                 request_topic, res.error_message, res.error_code)
 
-Once a connection is established to the DXL fabric, a _request message_ is created with a topic that targets the remote commands of the DXL Nmap Service.
+Once a connection is established to the DXL fabric, a _request message_ is created with a topic that targets the remote commands of the OpenDXL Nmap Service.
 
 The final step is to display the contents of the returned dictionary (``dict``) which contains the results of the
 aggressive scan report.
