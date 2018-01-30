@@ -1,5 +1,5 @@
 # Configuration
-The Nmap OpenDXL Service application requires a set of configuration files to operate.
+The OpenDXL Nmap Service application requires a set of configuration files to operate.
 
 This distribution contains a _config_ sub-directory that includes the configuration files that must be populated prior to running the application.
 
@@ -29,7 +29,7 @@ The following is an example of a populated DXL client configuration file:
             {24397e4d-645f-4f2f-974f-f98c55bdddf7}={24397e4d-645f-4f2f-974f-f98c55bdddf7};8883;mybroker2;192.168.1.13
 
 
-## DXL OpenNmap Service (dxlnmapservice.config)
+## OpenDXL Nmap Service (dxlnmapservice.config)
 The required _dxlnmapservice.config_ file is used to configure the application.
 
 ## Logging File (logging.config)
