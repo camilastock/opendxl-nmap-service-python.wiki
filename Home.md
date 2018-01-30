@@ -1,6 +1,6 @@
-# McAfee Nmap DXL Python Service
+# Nmap DXL Python Service
 
-See the navigation bar on the right for an overview of the McAfee Nmap DXL Python Service and examples.
+See the navigation bar on the right for an overview of the Nmap DXL Python Service and examples.
 
 ## Overview
 
