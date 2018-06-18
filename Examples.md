@@ -6,8 +6,8 @@ For more information see:
     https://nmap.org
 
 ## Prerequisites
-* The samples configuration step has been completed (see [Sample Configuration](https://github-lvs.corpzone.internalzone.com/detect/opendxl-nmap-service-python/wiki/Samples-Configuration) wiki)
-* The OpenDXL Nmap Service Python is running (see [Running](https://github-lvs.corpzone.internalzone.com/detect/opendxl-nmap-service-python/wiki/Running) wiki)
+* The samples configuration step has been completed (see [Sample Configuration](https://github.com/camilastock/opendxl-nmap-service-python/wiki/Samples-Configuration) wiki)
+* The OpenDXL Nmap Service Python is running (see [Running](https://github.com/camilastock/opendxl-nmap-service-python/wiki/Running) wiki)
 
 ## Setup
 Modify the example to include the targets and options in the file you want to scan.
