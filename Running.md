@@ -3,7 +3,7 @@ Once the application library has been installed and the configuration files are 
 
         python -m dxlnmapservice <configuration-directory>
 
-The "configuration-directory" argument must point to a directory containing the configuration files required for the application (see [Configuration](https://github-lvs.corpzone.internalzone.com/detect/opendxl-nmap-service-python/wiki/Configuration) wiki).
+The "configuration-directory" argument must point to a directory containing the configuration files required for the application (see [Configuration](https://github.com/camilastock/opendxl-nmap-service-python/wiki/Configuration) wiki).
 
 For example:
 
