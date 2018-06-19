@@ -6,12 +6,6 @@
 
 * Python 2.7.9 or higher installed within a Windows or Linux environment (Python 3 is not supported at this time).
 
-* Python-libnmap installed within a Windows or Linux environment
-
-    pip install python-libnmap
-
-   You can look for more information in https://pypi.python.org/pypi/python-libnmap
-
 * Nnmap tool installed within a Windows or Linux environment
 
    You can look for more information in <https://nmap.org/download.html>
