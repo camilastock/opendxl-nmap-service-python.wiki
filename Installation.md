@@ -13,7 +13,7 @@
    _Note:_ The environment variable "nmap" must be populated with the fully-qualified location of the Nmap 
    executable/binary. For windows operating system, this should be added into the PATH.
 
-   _Note:_ The Python service would need to be able to execute the nmap tool as the root user
+   _Note:_ The nmap Python Service would need to be able to execute the nmap tool as the root user.
 
 
 # Installation
